@@ -5,8 +5,17 @@
     "sup": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2005-26_2026_10_29/eSUP/menu.html",
     "aic": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2005-26_2026_10_29/eAIC/menu.html"
   },
-  "checked_at": "2026-12-01T14:00:29.672308+00:00",
+  "checked_at": "2026-12-02T14:51:41.397123+00:00",
   "documents": [
+    {
+      "type": "SUP",
+      "number": "30/26",
+      "title": "CONSTRUCTION WORK AT KAOHSIUNG INTL AIRPORT",
+      "publication_date": "02 DEC 2026",
+      "effective_from": "24 DEC 2026",
+      "effective_until": null,
+      "url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2005-26_2026_10_29/eSUP/30-26_2026_12_24/SUP-en-GB.html#SUP"
+    },
     {
       "type": "SUP",
       "number": "29/26",
