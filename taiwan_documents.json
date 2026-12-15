@@ -5,8 +5,17 @@
     "sup": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2005-26_2026_10_29/eSUP/menu.html",
     "aic": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2005-26_2026_10_29/eAIC/menu.html"
   },
-  "checked_at": "2026-12-14T12:13:16.660216+00:00",
+  "checked_at": "2026-12-15T13:41:10.222890+00:00",
   "documents": [
+    {
+      "type": "SUP",
+      "number": "31/26",
+      "title": "ALTERNATE ROUTES AND MEASURES FOR AIRSPACE BLOCKED DUE TO FLIGHT TESTING (JAN to MAR 2027)",
+      "publication_date": "15 DEC 2026",
+      "effective_from": "05 JAN 2027",
+      "effective_until": "31 MAR 2027",
+      "url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2005-26_2026_10_29/eSUP/31-26_2027_01_05/SUP-en-GB.html#SUP"
+    },
     {
       "type": "SUP",
       "number": "30/26",
