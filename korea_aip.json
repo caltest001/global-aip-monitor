@@ -3,20 +3,9 @@
   "icao": "RK",
   "fir": "Incheon FIR",
   "source": "https://aim.koca.go.kr/eaipPub/Package/history-en-GB.html",
-  "checked_at": "2026-12-22T06:27:27.931523+00:00",
+  "checked_at": "2026-12-23T04:39:16.766398+00:00",
   "status": "OK",
   "current": {
-    "number": "13/26",
-    "amendment_type": "AIP AMDT",
-    "title": "AIP AMDT 13/26",
-    "publication_date": "10 DEC 2026",
-    "effective_date": "10 DEC 2026",
-    "effective_from": "10 DEC 2026",
-    "source_url": "https://aim.koca.go.kr/eaipPub/Package/2026-12-10/html/index-en-GB.html",
-    "package_url": "https://aim.koca.go.kr/eaipPub/Package/2026-12-10/html/index-en-GB.html",
-    "archive_url": null
-  },
-  "next": {
     "number": "12/26",
     "amendment_type": "AIRAC AIP AMDT",
     "title": "AIRAC AIP AMDT 12/26",
@@ -25,6 +14,17 @@
     "effective_from": "23 DEC 2026",
     "source_url": "https://aim.koca.go.kr/eaipPub/Package/2026-12-23-AIRAC/html/index-en-GB.html",
     "package_url": "https://aim.koca.go.kr/eaipPub/Package/2026-12-23-AIRAC/html/index-en-GB.html",
+    "archive_url": null
+  },
+  "next": {
+    "number": "13/26",
+    "amendment_type": "AIRAC AIP AMDT",
+    "title": "AIRAC AIP AMDT 13/26",
+    "publication_date": "10 DEC 2026",
+    "effective_date": "20 JAN 2027",
+    "effective_from": "20 JAN 2027",
+    "source_url": "https://aim.koca.go.kr/eaipPub/Package/2027-01-20-AIRAC/html/index-en-GB.html",
+    "package_url": "https://aim.koca.go.kr/eaipPub/Package/2027-01-20-AIRAC/html/index-en-GB.html",
     "archive_url": null
   },
   "counts": {
