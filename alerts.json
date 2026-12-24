@@ -91,7 +91,20 @@
       "effective_until": "31 MAR 2027",
       "source_url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2005-26_2026_10_29/eSUP/31-26_2027_01_05/SUP-en-GB.html#SUP",
       "first_seen": "2026-12-15T13:41:10.224313+00:00"
+    },
+    {
+      "document_id": "TW-AMDT-01-27",
+      "country": "Taiwan",
+      "fir": "Taipei FIR",
+      "document_type": "AMDT",
+      "document_number": "01/27",
+      "title": "AIRAC AIP AMDT 01/27",
+      "publication_date": "10 Dec 2026",
+      "effective_from": "21 Jan 2027",
+      "effective_until": null,
+      "source_url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2001-27_2027_01_21/documents/PDF/AMDT.pdf",
+      "first_seen": "2026-12-24T04:44:03.386597+00:00"
     }
   ],
-  "last_checked": "2026-12-23T22:32:10.800450+00:00"
+  "last_checked": "2026-12-24T04:44:03.386597+00:00"
 }
