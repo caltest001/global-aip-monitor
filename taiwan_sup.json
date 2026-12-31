@@ -2,7 +2,7 @@
   "state": "Taiwan",
   "icao": "RC",
   "source": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2006-26_2026_12_24/eSUP/menu.html",
-  "checked_at": "2026-12-31T13:50:54.236540+00:00",
+  "checked_at": "2026-12-31T23:06:45.601419+00:00",
   "documents": [
     {
       "type": "SUP",
@@ -75,15 +75,6 @@
       "effective_from": "21 OCT 2026",
       "effective_until": "30 JUL 2027",
       "url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2006-26_2026_12_24/eSUP/24-26_2026_10_21/SUP-en-GB.html#SUP"
-    },
-    {
-      "type": "SUP",
-      "number": "23/26",
-      "title": "ALTERNATE ROUTES AND MEASURES FOR AIRSPACE BLOCKED DUE TO FLIGHT TESTING (OCT to DEC 2026)",
-      "publication_date": "15 SEP 2026",
-      "effective_from": "01 OCT 2026",
-      "effective_until": "31 DEC 2026",
-      "url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2006-26_2026_12_24/eSUP/23-26_2026_10_01/SUP-en-GB.html#SUP"
     },
     {
       "type": "SUP",
@@ -240,15 +231,6 @@
     },
     {
       "type": "SUP",
-      "number": "10/25",
-      "title": "CRANES IN THE VICINITY OF TAIPEI / SONGSHAN AIRPORT",
-      "publication_date": "22 APR 2025",
-      "effective_from": "01 JUN 2025",
-      "effective_until": "31 DEC 2026",
-      "url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2006-26_2026_12_24/eSUP/10-25_2025_06_01/SUP-en-GB.html#SUP"
-    },
-    {
-      "type": "SUP",
       "number": "09/25",
       "title": "CRANES IN THE VICINITY OF TAIPEI / SONGSHAN AIRPORT",
       "publication_date": "22 APR 2025",
@@ -321,15 +303,6 @@
     },
     {
       "type": "SUP",
-      "number": "10/24",
-      "title": "TOWER CRANES IN THE VICINITY OF TAIPEI/SONGSHAN AIRPORT",
-      "publication_date": "13 MAR 2024",
-      "effective_from": "11 APR 2024",
-      "effective_until": "31 DEC 2026",
-      "url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2006-26_2026_12_24/eSUP/10-24_2024_04_11/SUP-en-GB.html#SUP"
-    },
-    {
-      "type": "SUP",
       "number": "06/24",
       "title": "UNSERVICEABILITY OF LUDAO VOR GID",
       "publication_date": "20 FEB 2024",
@@ -345,15 +318,6 @@
       "effective_from": "12 JAN 2024",
       "effective_until": "30 JUN 2025",
       "url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2006-26_2026_12_24/eSUP/02-24_2024_01_12/SUP-en-GB.html#SUP"
-    },
-    {
-      "type": "SUP",
-      "number": "27/22",
-      "title": "TOWER CRANES IN THE VICINITY OF TAIPEI/TAIWAN TAOYUAN INTERNATIONAL AIRPORT",
-      "publication_date": "16 DEC 2022",
-      "effective_from": "31 DEC 2022",
-      "effective_until": "13 MAY 2024",
-      "url": "https://ais.caa.gov.tw/eaip/AIRAC%20AIP%20AMDT%2006-26_2026_12_24/eSUP/27-22_2022_12_31/SUP-en-GB.html#SUP"
     },
     {
       "type": "SUP",

@@ -2,7 +2,7 @@
   "state": "Taiwan",
   "icao": "RC",
   "source": "https://ais.caa.gov.tw/eaip/",
-  "checked_at": "2026-12-31T13:50:16.806133+00:00",
+  "checked_at": "2026-12-31T23:06:14.318113+00:00",
   "status": "OK",
   "current": {
     "amendment": "AIRAC AIP AMDT 06/26",
